@@ -1,0 +1,1 @@
+I guess clone the repo and type `node server.js` to start the server, browse the localhost and it's route localhost/contact
